@@ -1,0 +1,12 @@
+pandas
+openpyxl
+python-dotenv
+anthropic
+packaging
+pyyaml
+mcp
+httpx
+gspread
+google-auth
+langchain
+langchain-anthropic

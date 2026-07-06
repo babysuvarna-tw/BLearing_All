@@ -1,0 +1,6 @@
+{
+  "/upload/page": "app/upload/page.js",
+  "/page": "app/page.js",
+  "/accounts/[accountId]/page": "app/accounts/[accountId]/page.js",
+  "/accounts/[accountId]/repos/[repoId]/page": "app/accounts/[accountId]/repos/[repoId]/page.js"
+}
